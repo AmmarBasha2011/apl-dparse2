@@ -1,0 +1,20 @@
+{
+  "name": "dparse2",
+  "package": "dparse2",
+  "version": "1.0.0",
+  "title": "مكتبة dparse2 — مكتبة dparse2 للغة APL للغة APL",
+  "description": "مكتبة dparse2 للغة APL. كلمات عربية للغة APL تلف حزمة dparse2.",
+  "entry": "dparse2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dparse2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dparse2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dparse2"
+}
