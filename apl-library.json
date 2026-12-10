@@ -3,7 +3,7 @@
  "package": "dparse2",
  "version": "1.0.0",
  "title": "مكتبة dparse2 للغة APL",
- "description": "مكتبة dparse2 للغة APL. كلمات عربية للغة APL تلف حزمة dparse2.",
+ "description": "تحليل ملفات اعتماديات بايثون بأسماء عربية: أسطر المتطلبات وقواعد التحليل.",
  "entry": "dparse2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
